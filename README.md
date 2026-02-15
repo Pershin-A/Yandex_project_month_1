@@ -7,7 +7,7 @@
 ## 📂 Структура проекта
 
 
-
+```
 project_month_1/
 ├── data/
 │ └── heart_train.csv # Данные для обучения
@@ -21,7 +21,7 @@ project_month_1/
 ├── model.pkl # Сохранённая модель (генерируется после обучения)
 ├── tmp/ # Временная папка для загруженных CSV
 └── README.md
-
+```
 
 ---
 
@@ -75,11 +75,11 @@ python -m src.train_and_save_model
 
 Скрипт:
 
-Предобрабатывает данные
+* Предобрабатывает данные
 
-Обучает CatBoostClassifier
+* Обучает CatBoostClassifier
 
-Сохраняет модель в model.pkl
+* Сохраняет модель в model.pkl
 
 🚀 Запуск API
 
