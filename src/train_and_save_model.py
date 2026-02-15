@@ -32,14 +32,12 @@ if __name__ == "__main__":
     DROP_COLUMNS = [TARGET, 'Diet', 'Gender', 'id']
     X = df.drop(columns=DROP_COLUMNS, errors="ignore")
 
-    # КРИТИЧЕСКО: одинаковый preprocessing как в predict
     X = X.drop(columns=["Unnamed: 0", "index"], errors="ignore")
     X = select_columns(X)
     X = cast_types(X)
 
     print("Final train columns:", list(X.columns))
 
-    # модель отдельно
     model = CatBoostClassifier(
         loss_function='Logloss',
         random_seed=42,
